@@ -8,6 +8,10 @@ a.out
 **/*.a
 **/**/*.a
 
+*.o
+**/*.o
+**/**/*.o
+
 *.sw*
 **/*.sw*
 **/**/*.sw*
@@ -17,3 +21,5 @@ main*.c
 **/**/main*.c
 
 GenericPointers.c
+
+Makefile
