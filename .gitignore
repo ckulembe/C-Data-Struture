@@ -23,3 +23,5 @@ main*.c
 GenericPointers.c
 
 Makefile
+
+vgcore*

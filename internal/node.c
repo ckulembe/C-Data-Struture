@@ -21,6 +21,7 @@ void            delete_node( NODE* _node, void (*_free)( void * _ptr ) )
                 _free( _node->_data );
         
         free( _node );
+        _node = NULL;
 }
 
 void*   node_detach( NODE* _node )
